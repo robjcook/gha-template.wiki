@@ -1,1 +1,6 @@
-Home
+```
+.tmux.conf
+bind e setw synchronize-panes on
+bind E setw synchronize-panes off
+set -g mouse on
+```
